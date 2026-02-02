@@ -1,0 +1,17 @@
+# Backend
+Backend/backend/bin/
+Backend/backend/obj/
+*.user
+*.suo
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environnement
+.env
+appsettings.Development.json
+
+# Divers
+.vs/
+*.log
